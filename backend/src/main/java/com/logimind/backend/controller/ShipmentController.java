@@ -29,6 +29,8 @@ public class ShipmentController {
     public ResponseEntity<Shipment> createShipment(
             @Valid @RequestBody Shipment shipment) {
 
+        shipment.setId(null);
+        shipment.setCreatedAt(null);
         Shipment saved = shipmentService.createShipment(shipment);
 
         return ResponseEntity

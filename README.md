@@ -176,3 +176,6 @@ AI-powered features are planned and are not yet implemented.
 ## Project Status
 
 Active development.
+
+## AI-enabled full-stack upgrade
+See [DEPLOY.md](DEPLOY.md) for setup, architecture, limitations and verification.
